@@ -13,6 +13,7 @@ Check out the source for the node and build:
 - `cd gopigo3_node`
 - `sudo mv * ~/gopigo3_ws/src`
 - `cd ~/gopigo3_ws/`
+- `rosdep install --from-paths src --ignore-src -y`
 - `catkin_make`
 
 Add the GoPiGo3 environment variable to the `~/.bashrc` file and make it effective.
