@@ -19,6 +19,6 @@ Check out the source for the node and build:
 Add the GoPiGo3 environment variable to the `~/.bashrc` file and make it effective.
 - `echo "source ~/gopigo3_ws/devel/setup.bash" >> ~/.bashrc`
 - `source ~/.bashrc`
-- `cd ~/gopigo3_ws/devel`
-- `source setup.bash`
+- `cd ~/gopigo3_ws`
+- `source devel/setup.bash`
 
